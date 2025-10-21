@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WORLDTOUR</title>
+     <link href="{% static 'css/nav.css' %}" rel="stylesheet" />
+
+</head>
+<body>
+
+<ul>
+  <li><a href="{% url 'index' %}">Home</a></li>
+
+  <li><a href="{% url 'about_us' %}">About Us</a></li>
+  <li><a href="{% url 'destination'%}">Destination</a></li>
+  <li><a href="#about">About</a></li>
+</ul>
+<p> WELCOME TO TOURAGENCY</p>
+
+</body>
+</html>
